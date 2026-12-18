@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#09070b" />
+  <title>For Al ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <main class="app" aria-live="polite">
+    <section class="scene active" id="flowerScene">
+      <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+      <div class="flower-stage particle-bouquet-stage">
+        <canvas id="bouquetParticles" aria-hidden="true"></canvas>
+        <div class="bouquet-art" aria-label="Buket mawar pink dan putih">
+          <svg viewBox="0 0 320 330" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8f0"/><stop offset=".52" stop-color="#ead8d9"/><stop offset="1" stop-color="#cdaebd"/></linearGradient>
+              <linearGradient id="pinkRose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe0e9"/><stop offset=".55" stop-color="#e88ba9"/><stop offset="1" stop-color="#a94c70"/></linearGradient>
+              <linearGradient id="whiteRose" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f1e6e9"/><stop offset="1" stop-color="#cbb4c1"/></linearGradient>
+              <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b4c6a0"/><stop offset="1" stop-color="#486b55"/></linearGradient>
+              <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+            </defs>
+            <ellipse cx="160" cy="272" rx="94" ry="18" fill="#e7a9c7" opacity=".15" filter="url(#soft)"/>
+            <g stroke="#58765d" stroke-width="5" stroke-linecap="round" fill="none"><path d="M160 142 Q151 206 128 278"/><path d="M160 145 Q172 210 190 278"/><path d="M126 139 Q136 207 151 278"/><path d="M190 138 Q180 205 164 278"/><path d="M105 152 Q132 215 142 279"/><path d="M214 151 Q183 220 176 279"/></g>
+            <g fill="url(#leaf)"><path d="M131 203 Q82 165 77 207 Q100 229 131 203Z"/><path d="M183 218 Q224 177 239 211 Q220 238 183 218Z"/><path d="M145 238 Q101 217 101 249 Q124 266 145 238Z"/><path d="M175 244 Q218 225 218 255 Q194 273 175 244Z"/><path d="M157 190 Q132 156 115 177 Q126 201 157 190Z"/></g>
+            <path d="M69 128 Q160 166 251 126 L207 309 Q160 331 113 309Z" fill="url(#paper)" stroke="#f6e8ec" stroke-width="2"/>
+            <path d="M80 139 Q160 184 241 137" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+            <path d="M160 211 L160 306" stroke="#fff" stroke-width="2" opacity=".55"/>
+            <g transform="translate(160 137)">
+              <g transform="translate(-67 -35) scale(.86)"><circle r="37" fill="url(#pinkRose)"/><g fill="#f7b5c8"><ellipse cy="-18" rx="13" ry="22"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(72)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(144)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(216)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(288)"/></g><path d="M-13 3 Q-5 -17 12 -5 Q22 10 0 17 Q-17 15 -13 3Z" fill="#b94f75"/><path d="M-5 2 Q0 -8 8 -2 Q10 6 0 9Z" fill="#f9d3dc"/></g>
+              <g transform="translate(0 -63) scale(1.03)"><circle r="39" fill="url(#whiteRose)"/><g fill="#fff"><ellipse cy="-18" rx="14" ry="23"/><ellipse cy="-18" rx="14" ry="23" transform="rotate(72)"/><ellipse cy="-18" rx="14" ry="23" transform="rotate(144)"/><ellipse cy="-18" rx="14" ry="23" transform="rotate(216)"/><ellipse cy="-18" rx="14" ry="23" transform="rotate(288)"/></g><path d="M-13 3 Q-5 -17 12 -5 Q22 10 0 17 Q-17 15 -13 3Z" fill="#d9c4ce"/><path d="M-5 2 Q0 -8 8 -2 Q10 6 0 9Z" fill="#fff"/></g>
+              <g transform="translate(67 -35) scale(.86)"><circle r="37" fill="url(#pinkRose)"/><g fill="#f7b5c8"><ellipse cy="-18" rx="13" ry="22"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(72)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(144)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(216)"/><ellipse cy="-18" rx="13" ry="22" transform="rotate(288)"/></g><path d="M-13 3 Q-5 -17 12 -5 Q22 10 0 17 Q-17 15 -13 3Z" fill="#b94f75"/><path d="M-5 2 Q0 -8 8 -2 Q10 6 0 9Z" fill="#f9d3dc"/></g>
+              <g transform="translate(-105 16) scale(.66)"><circle r="36" fill="url(#whiteRose)"/><g fill="#fff"><ellipse cy="-17" rx="14" ry="22"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(72)"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(144)"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(216)"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(288)"/></g><circle r="9" fill="#e4c9a3"/></g>
+              <g transform="translate(105 16) scale(.66)"><circle r="36" fill="url(#pinkRose)"/><g fill="#f7b5c8"><ellipse cy="-17" rx="14" ry="22"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(72)"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(144)"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(216)"/><ellipse cy="-17" rx="14" ry="22" transform="rotate(288)"/></g><circle r="9" fill="#bd6484"/></g>
+            </g>
+            <path d="M128 247 Q160 233 192 247 L184 276 Q160 287 136 276Z" fill="#c66c8b"/><path d="M160 248 C128 226 119 256 153 262 C125 281 151 294 160 267 C169 294 195 281 167 262 C201 256 192 226 160 248Z" fill="#e9a2ba" stroke="#f8d4df" stroke-width="2"/><path d="M157 263 L142 311 L159 298 L168 313 L164 263Z" fill="#bb6686"/>
+          </svg>
+        </div>
+      </div>
+      <h1 class="serif">For you, <em>Al.</em></h1>
+      <p class="sub">A bouquet made of little pieces of love, just for you.</p>
+      <p class="sub bouquet-caption">Untuk Al, dari Yus dengan sepenuh hati. ♡</p>
+      <div class="step">01 <span>—</span> 05</div>
+    </section>
+
+    <section class="scene" id="questionScene">
+      <div class="eyebrow">CAN I ASK YOU?</div><div class="question-mark">♡</div>
+      <h2 class="serif question" id="questionText">Masih bete nggak,<br><em>sayang?</em></h2>
+      <p class="sub" id="questionSub">Jawab jujur, ya. 🥺</p>
+      <div class="choices" id="questionChoices"></div><p class="response" id="response"></p>
+    </section>
+
+    <section class="scene" id="thanksScene">
+      <div class="eyebrow">THAT MAKES YUS HAPPY</div><div class="present-icon">♡</div>
+      <h1 class="serif">Makasih sudah<br><em>sayang Yus &lt;3</em></h1>
+      <p class="sub">Yus senang masih punya Al untuk diajak memperbaiki semuanya.</p>
+      <button class="primary" id="toMystery">Lanjut, sayang <span>→</span></button>
+    </section>
+
+    <section class="scene" id="boxScene">
+      <div class="eyebrow">A LITTLE SURPRISE</div>
+      <h2 class="serif">Yus ada hadiah<br><em>buat Al.</em></h2>
+      <p class="sub">Ada sesuatu yang Yus siapkan khusus buat kamu.</p>
+      <button class="gift-wrap" id="giftBox" aria-label="Lanjut ke mistery gift">
+        <span class="box-glow"></span><span class="gift-lid"><i></i></span>
+        <span class="gift-base"><i class="ribbon-v"></i><i class="ribbon-h"></i></span><span class="gift-bow">♡</span>
+      </button>
+      <p class="hint" id="boxHint">TAP THE MYSTERY GIFT</p>
+    </section>
+
+    <section class="scene" id="choiceGiftScene">
+      <div class="eyebrow">ONE LITTLE QUESTION</div><div class="present-icon">🎁</div>
+      <h2 class="serif">Mau buka<br><em>mystery gift?</em></h2>
+      <p class="sub">Yus penasaran lihat reaksi Al. 🥹</p>
+      <div class="choices"><button class="choice secondary" id="notOpen">Tidak</button><button class="choice primary-choice" id="openPresent">Buka mystery gift ♡</button></div>
+      <p class="response" id="presentResponse"></p>
+    </section>
+
+    <section class="scene" id="finalScene">
+      <div class="eyebrow">A GIFT FROM YUS</div>
+      <div class="ring-stage particle-ring-stage code-ring-stage" role="img" aria-label="Cincin emas putih dan berlian yang terbentuk dari debu partikel bercahaya">
+        <canvas id="ringParticles" aria-hidden="true"></canvas>
+      </div>
+      <h1 class="serif final-love">Yus sayang banget<br><em>sama Al &lt;3</em></h1>
+      <p class="signature">With all my love, <span>— Yus ♡</span></p>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
